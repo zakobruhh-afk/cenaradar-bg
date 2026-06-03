@@ -1,0 +1,22 @@
+{
+  "name": "cenaradar-bg",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CenaRadar BG - demo price comparison web app for Bulgarian grocery promotions.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest"
+  }
+}
